@@ -1,0 +1,45 @@
+# .gitignore
+
+# Virtual environment
+FREUID/
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large files)
+data/raw/
+data/processed/
+data/external/
+*.csv
+*.parquet
+*.h5
+*.pkl
+
+# Models (large binaries)
+models/
+*.pt
+*.pth
+*.onnx
+*.pb
+
+# Logs & MLflow
+logs/
+mlruns/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
